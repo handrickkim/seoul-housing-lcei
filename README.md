@@ -26,3 +26,6 @@ The index is a proposed decision-support metric, not a validated measure of resi
 
 ## Reconstructed follow-up
 [Methodology and input schema](docs/methodology.md) · [Pipeline](lcei.py) · [Dependencies](requirements.txt). Run with the original CSV inputs after adapting column names. No empirical replication is claimed yet.
+
+## Restoration status
+Original data and results are not available; no empirical results are published here. See [data acquisition and restoration status](docs/data-acquisition.md). The reconstructed pipeline is covered by synthetic-data code tests only (`python -m unittest discover -s tests`).
