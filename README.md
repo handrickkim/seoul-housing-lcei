@@ -19,4 +19,7 @@ Data preprocessing, address geocoding, spatial feature generation and index stru
 Python, pandas, public datasets, Kakao Local API, geospatial feature engineering.
 
 ## Scope
-The index is a proposed decision-support metric, not a validated measure of resident satisfaction. Original notebook and data are not included in this initial portfolio entry.
+The index is a proposed decision-support metric, not a validated measure of resident satisfaction. Original data are not included.
+
+## Source notebook
+[Historical analysis notebook](notebooks/lcei_original.ipynb) — 24 code cells preserved, outputs removed and Kakao credential replaced by an environment variable. Original CSV inputs are not bundled. The notebook is an iterative archive, not a verified end-to-end pipeline.
