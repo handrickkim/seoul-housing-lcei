@@ -10,7 +10,7 @@ Evaluate affordable studio housing by combining rent, access to amenities and su
 - Filter deposits to KRW 5–20 million, monthly rent to at least KRW 100,000, and floor area to at most 28 square metres.
 - Geocode addresses using Kakao Local API.
 - Calculate distance-weighted amenity and subway scores within 1.5 km, apply log transformation and normalize to a 100-point scale.
-- Combine normalized amenity and subway scores with equal weights to form a living-environment score; incorporate rent-based cost scoring into the proposed LCEI.
+- The historical notebook contains 60/40 amenity/subway weights and multiple index variants. See methodology for the reconstructed follow-up design.
 
 ## My contributions
 Data preprocessing, address geocoding, spatial feature generation and index structure design.
@@ -23,3 +23,6 @@ The index is a proposed decision-support metric, not a validated measure of resi
 
 ## Source notebook
 [Historical analysis notebook](notebooks/lcei_original.ipynb) — 24 code cells preserved, outputs removed and Kakao credential replaced by an environment variable. Original CSV inputs are not bundled. The notebook is an iterative archive, not a verified end-to-end pipeline.
+
+## Reconstructed follow-up
+[Methodology and input schema](docs/methodology.md) · [Pipeline](lcei.py) · [Dependencies](requirements.txt). Run with the original CSV inputs after adapting column names. No empirical replication is claimed yet.
