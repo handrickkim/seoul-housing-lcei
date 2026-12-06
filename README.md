@@ -9,14 +9,16 @@ Evaluate affordable studio housing by combining rent, access to amenities and su
 - Seoul 2024 rental transaction data (approximately 140,000 source records before filtering), commercial district data and urban railway station coordinates.
 - Filter deposits to KRW 5–20 million, monthly rent to at least KRW 100,000, and floor area to at most 28 square metres.
 - Geocode addresses using Kakao Local API.
-- Calculate distance-weighted amenity and subway scores within 1.5 km, apply log transformation and normalize to a 100-point scale.
+- Calculate distance-band-weighted accessibility scores (amenities up to 800 m; subway up to 1,500 m), with logarithmic count transformations and percentile-based normalization.
 - The historical notebook contains 60/40 amenity/subway weights and multiple index variants. See methodology for the reconstructed follow-up design.
 
 ## My contributions
-Data preprocessing, address geocoding, spatial feature generation and index structure design.
+- Original coursework: data preprocessing, address geocoding, spatial feature generation and index structure design.
+- AI-assisted follow-up: reconstructed the spatial scoring pipeline using BallTree radius queries with Haversine distance, retaining the original notebook.
+- Six synthetic-data tests were reported passing, including brute-force distance comparison, coordinate validation and district-level filtering. No original-data replication is claimed.
 
 ## Tech stack
-Python, pandas, public datasets, Kakao Local API, geospatial feature engineering.
+Python, pandas, NumPy, scikit-learn, BallTree, H3, Numba, Kakao Local API, Folium, Matplotlib.
 
 ## Scope
 The index is a proposed decision-support metric, not a validated measure of resident satisfaction. Original data are not included.
