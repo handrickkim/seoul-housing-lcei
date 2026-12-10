@@ -18,7 +18,8 @@ Evaluate affordable studio housing by combining rent, access to amenities and su
 - Six synthetic-data tests were reported passing, including brute-force distance comparison, coordinate validation and district-level filtering. No original-data replication is claimed.
 
 ## Tech stack
-Python, pandas, NumPy, scikit-learn, BallTree, H3, Numba, Kakao Local API, Folium, Matplotlib.
+- **Reconstructed pipeline (`lcei.py`, `requirements.txt`):** Python, pandas, NumPy and scikit-learn (`BallTree` radius queries with the Haversine metric).
+- **Archived original notebook (`notebooks/lcei_original.ipynb`):** pandas, Matplotlib, Kakao Local API, H3, Numba and Folium. H3, Numba and Folium are not listed in `requirements.txt`, so the notebook cannot be run from that file alone.
 
 ## Scope
 The index is a proposed decision-support metric, not a validated measure of resident satisfaction. Original data are not included.
